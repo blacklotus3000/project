@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bcfxdv5r1bjc5"]
+
+[ext_resource type="PackedScene" uid="uid://b3wnhm421hanp" path="res://scenes/tile_map_bottom.tscn" id="1_3jq38"]
+[ext_resource type="PackedScene" uid="uid://hekr7q0le3sj" path="res://scenes/victory.tscn" id="2_m5fyv"]
+
+[node name="Bottom_Level2" type="Node2D" unique_id=482815884]
+
+[node name="TileMap" parent="." unique_id=928400626 instance=ExtResource("1_3jq38")]
+
+[node name="Victory" parent="." unique_id=800984337 instance=ExtResource("2_m5fyv")]
+position = Vector2(-162.5, -34)
+scale = Vector2(0.625, 0.625)
+
+[node name="Spawn" type="Marker2D" parent="." unique_id=291105104]
+position = Vector2(1, 32)

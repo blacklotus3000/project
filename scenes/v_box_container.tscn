@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://co7poouba542o"]
+
+[ext_resource type="PackedScene" uid="uid://bwhmhib1goty0" path="res://scenes/top_level_1.tscn" id="1_268ij"]
+[ext_resource type="PackedScene" uid="uid://h581ueehc4pe" path="res://scenes/player_1.tscn" id="1_jdw6t"]
+[ext_resource type="PackedScene" uid="uid://d00bh0f1u5qba" path="res://scenes/player_2.tscn" id="2_268ij"]
+[ext_resource type="PackedScene" uid="uid://dy06fosk84i5" path="res://scenes/bottom_level_1.tscn" id="4_6tuib"]
+
+[node name="VBoxContainer" type="VBoxContainer" unique_id=1664680237]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=1811149101]
+layout_mode = 2
+size_flags_vertical = 3
+stretch = true
+mouse_target = true
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1049029120]
+handle_input_locally = false
+size = Vector2i(1152, 322)
+render_target_update_mode = 4
+
+[node name="WorldTop" type="Node2D" parent="SubViewportContainer/SubViewport" unique_id=1307408884]
+
+[node name="Top_Level1" parent="SubViewportContainer/SubViewport/WorldTop" unique_id=1404975913 instance=ExtResource("1_268ij")]
+
+[node name="Camera2D" type="Camera2D" parent="SubViewportContainer/SubViewport/WorldTop" unique_id=282642162]
+zoom = Vector2(2, 2)
+
+[node name="Player1" parent="SubViewportContainer/SubViewport/WorldTop" unique_id=1159158557 instance=ExtResource("1_jdw6t")]
+position = Vector2(0, 32)
+
+[node name="SubViewportContainer2" type="SubViewportContainer" parent="." unique_id=1224853447]
+layout_mode = 2
+size_flags_vertical = 3
+stretch = true
+mouse_target = true
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer2" unique_id=715747773]
+handle_input_locally = false
+size = Vector2i(1152, 322)
+render_target_update_mode = 4
+
+[node name="WorldBottom" type="Node2D" parent="SubViewportContainer2/SubViewport" unique_id=363022133]
+
+[node name="Bottom_Level1" parent="SubViewportContainer2/SubViewport/WorldBottom" unique_id=482815883 instance=ExtResource("4_6tuib")]
+
+[node name="Camera2D" type="Camera2D" parent="SubViewportContainer2/SubViewport/WorldBottom" unique_id=968860491]
+ignore_rotation = false
+zoom = Vector2(2, -2)
+
+[node name="Player2" parent="SubViewportContainer2/SubViewport/WorldBottom" unique_id=272786544 instance=ExtResource("2_268ij")]
+position = Vector2(0, 32)

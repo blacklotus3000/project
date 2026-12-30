@@ -1,0 +1,47 @@
+extends Node
+
+var current_level = 1
+var top = false
+var bottom = false
+var playing_vic = false
+
+var timer: Timer
+
+func _ready() -> void:
+	timer = Timer.new()
+	timer.one_shot = true
+	timer.wait_time = 1.0
+	timer.timeout.connect(_on_timer_timeout)
+	add_child(timer)
+
+func _on_timer_timeout() -> void:
+	if current_level < 3:
+		change_lvl("res://scenes/top_level_" + str(current_level + 1)+ ".tscn", "res://scenes/bottom_level_" + str(current_level+1)+ ".tscn")
+	else:
+		get_tree().change_scene_to_file("res://scenes/credits.tscn")
+	current_level += 1
+	top = false
+	bottom = false
+	await get_tree().create_timer(0.2).timeout
+	playing_vic = false
+
+
+func change_lvl(top_path: String, bottom_path: String) -> void:
+	var top_scene : PackedScene = load(top_path)
+	var bottom_scene : PackedScene = load(bottom_path)
+	
+	var worlds = [get_node("/root/VBoxContainer/SubViewportContainer/SubViewport/WorldTop"), get_node("/root/VBoxContainer/SubViewportContainer2/SubViewport/WorldBottom")]
+	var scenes = [top_scene,bottom_scene]
+	
+	get_tree().set_group("Player1", "velocity", Vector2.ZERO)
+	get_tree().set_group("Player2", "velocity", Vector2.ZERO)
+	
+	for i in worlds.size():
+		var old_level = worlds[i].get_child(0)
+		worlds[i].remove_child(old_level)
+		old_level.queue_free()
+		var newlevel = scenes[i].instantiate()
+		worlds[i].add_child(newlevel)
+		worlds[i].move_child(newlevel, 0)
+		var player_groups = ["Player1", "Player2"]
+		get_tree().get_first_node_in_group(player_groups[i]).global_position = newlevel.get_node("Spawn").global_position
