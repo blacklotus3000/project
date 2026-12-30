@@ -7,6 +7,7 @@ var playing_vic = false
 var Entered = false
 var Rev1 = false
 var Rev2 = false
+var Level3_top = true
 
 var timer: Timer
 
@@ -16,6 +17,10 @@ func _ready() -> void:
 	timer.wait_time = 1.0
 	timer.timeout.connect(_on_timer_timeout)
 	add_child(timer)
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_focus_next"):
+		Level3_top = !Level3_top
 
 func _on_timer_timeout() -> void:
 	if current_level < 3:
@@ -32,6 +37,8 @@ func _on_timer_timeout() -> void:
 func change_lvl(top_path: String, bottom_path: String) -> void:
 	Rev1 = false
 	Rev2 = false
+	Entered = false
+	Level3_top = true
 	var top_scene : PackedScene = load(top_path)
 	var bottom_scene : PackedScene = load(bottom_path)
 	var worlds = [get_node("/root/VBoxContainer/SubViewportContainer/SubViewport/WorldTop"), get_node("/root/VBoxContainer/SubViewportContainer2/SubViewport/WorldBottom")]

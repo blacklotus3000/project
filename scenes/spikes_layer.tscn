@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://debu7danuivf3"]
+
+[ext_resource type="PackedScene" uid="uid://jcw7o522u8gr" path="res://scenes/spike.tscn" id="1_ttxqg"]
+
+[node name="SpikesLayer" type="Node2D" unique_id=1186347998]
+
+[node name="Spike" parent="." unique_id=1668870546 instance=ExtResource("1_ttxqg")]
+position = Vector2(-71, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike18" parent="." unique_id=1022350544 instance=ExtResource("1_ttxqg")]
+position = Vector2(180, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike19" parent="." unique_id=206871614 instance=ExtResource("1_ttxqg")]
+position = Vector2(156, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike16" parent="." unique_id=1296079412 instance=ExtResource("1_ttxqg")]
+position = Vector2(133.99998, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike17" parent="." unique_id=1425748475 instance=ExtResource("1_ttxqg")]
+position = Vector2(114, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike8" parent="." unique_id=1271384758 instance=ExtResource("1_ttxqg")]
+position = Vector2(90, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike9" parent="." unique_id=932544046 instance=ExtResource("1_ttxqg")]
+position = Vector2(67, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike11" parent="." unique_id=68687825 instance=ExtResource("1_ttxqg")]
+position = Vector2(42.999985, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike12" parent="." unique_id=592964774 instance=ExtResource("1_ttxqg")]
+position = Vector2(20, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike13" parent="." unique_id=460430260 instance=ExtResource("1_ttxqg")]
+position = Vector2(-2, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike14" parent="." unique_id=1623277086 instance=ExtResource("1_ttxqg")]
+position = Vector2(-25, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike3" parent="." unique_id=1267120483 instance=ExtResource("1_ttxqg")]
+position = Vector2(-47, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike4" parent="." unique_id=174886402 instance=ExtResource("1_ttxqg")]
+position = Vector2(-95, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike5" parent="." unique_id=202057431 instance=ExtResource("1_ttxqg")]
+position = Vector2(-119, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike6" parent="." unique_id=1802016597 instance=ExtResource("1_ttxqg")]
+position = Vector2(-141, 17)
+scale = Vector2(1.5, -2.195)
+
+[node name="Spike7" parent="." unique_id=1248371303 instance=ExtResource("1_ttxqg")]
+position = Vector2(-163, 17)
+scale = Vector2(1.5, -2.195)

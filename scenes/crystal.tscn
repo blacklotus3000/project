@@ -59,10 +59,11 @@ size = Vector2(20, 64)
 [node name="Crystal" type="AnimatedSprite2D" unique_id=1738476090]
 sprite_frames = SubResource("SpriteFrames_jxjg7")
 autoplay = "default"
-frame_progress = 0.8213839
+frame_progress = 0.1660437
 script = ExtResource("2_t4dcj")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1285008851]
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=111884954]
 shape = SubResource("RectangleShape2D_psy0v")

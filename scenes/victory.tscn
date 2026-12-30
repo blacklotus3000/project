@@ -92,6 +92,7 @@ frame_progress = 0.79570156
 script = ExtResource("3_hl81x")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=52778444]
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1333682542]
 position = Vector2(0, 10)
