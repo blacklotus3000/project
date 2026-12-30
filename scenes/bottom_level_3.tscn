@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b3wnhm421hanp" path="res://scenes/tile_map_bottom.tscn" id="1_3jq38"]
 [ext_resource type="PackedScene" uid="uid://hekr7q0le3sj" path="res://scenes/victory.tscn" id="2_m5fyv"]
+[ext_resource type="PackedScene" uid="uid://bv0qrtbeg7stm" path="res://scenes/canvas_layer.tscn" id="3_m5fyv"]
 
 [node name="Bottom_Level2" type="Node2D" unique_id=482815884]
 
@@ -13,3 +14,5 @@ scale = Vector2(0.625, 0.625)
 
 [node name="Spawn" type="Marker2D" parent="." unique_id=291105104]
 position = Vector2(1, 32)
+
+[node name="CanvasLayer" parent="." unique_id=1622127396 instance=ExtResource("3_m5fyv")]

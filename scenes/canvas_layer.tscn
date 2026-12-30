@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bv0qrtbeg7stm"]
+
+[ext_resource type="Script" uid="uid://pueiap10db08" path="res://color_rect.gd" id="1_c4rma"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1622127396]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=898486999]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_c4rma")

@@ -5,6 +5,8 @@ var top = false
 var bottom = false
 var playing_vic = false
 var Entered = false
+var Rev1 = false
+var Rev2 = false
 
 var timer: Timer
 
@@ -28,15 +30,14 @@ func _on_timer_timeout() -> void:
 
 
 func change_lvl(top_path: String, bottom_path: String) -> void:
+	Rev1 = false
+	Rev2 = false
 	var top_scene : PackedScene = load(top_path)
 	var bottom_scene : PackedScene = load(bottom_path)
-	
 	var worlds = [get_node("/root/VBoxContainer/SubViewportContainer/SubViewport/WorldTop"), get_node("/root/VBoxContainer/SubViewportContainer2/SubViewport/WorldBottom")]
 	var scenes = [top_scene,bottom_scene]
-	
 	get_tree().set_group("Player1", "velocity", Vector2.ZERO)
 	get_tree().set_group("Player2", "velocity", Vector2.ZERO)
-	
 	for i in worlds.size():
 		var old_level = worlds[i].get_child(0)
 		worlds[i].remove_child(old_level)

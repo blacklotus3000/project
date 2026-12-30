@@ -59,7 +59,7 @@ size = Vector2(20, 64)
 [node name="Crystal" type="AnimatedSprite2D" unique_id=1738476090]
 sprite_frames = SubResource("SpriteFrames_jxjg7")
 autoplay = "default"
-frame_progress = 0.80737877
+frame_progress = 0.8213839
 script = ExtResource("2_t4dcj")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1285008851]
