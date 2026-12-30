@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dxig2mljhqq3x" path="res://assets/Main Characters/Pink Man/Idle (32x32).png" id="2_0mr0g"]
 [ext_resource type="Texture2D" uid="uid://7cscuuoi5265" path="res://assets/Main Characters/Pink Man/Jump (32x32).png" id="3_v7tvf"]
 [ext_resource type="Texture2D" uid="uid://b4inmrn0op4if" path="res://assets/Main Characters/Pink Man/Run (32x32).png" id="4_povjg"]
+[ext_resource type="AudioStream" uid="uid://dtpi5hgphu4wp" path="res://assets/sounds/jump.wav" id="6_v7tvf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ne6jw"]
 atlas = ExtResource("1_oc1kf")
@@ -221,3 +222,6 @@ frame_progress = 0.5708126
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=740167625]
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_hkoe6")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=342446649]
+stream = ExtResource("6_v7tvf")

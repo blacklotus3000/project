@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://h581ueehc4pe" path="res://scenes/player_1.tscn" id="1_jdw6t"]
 [ext_resource type="PackedScene" uid="uid://d00bh0f1u5qba" path="res://scenes/player_2.tscn" id="2_268ij"]
 [ext_resource type="PackedScene" uid="uid://dy06fosk84i5" path="res://scenes/bottom_level_1.tscn" id="4_6tuib"]
+[ext_resource type="PackedScene" uid="uid://df4mq47ixrk05" path="res://scenes/main_menu.tscn" id="5_6tuib"]
 
 [node name="VBoxContainer" type="VBoxContainer" unique_id=1664680237]
 anchors_preset = 15
@@ -55,3 +56,6 @@ zoom = Vector2(2, -2)
 
 [node name="Player2" parent="SubViewportContainer2/SubViewport/WorldBottom" unique_id=272786544 instance=ExtResource("2_268ij")]
 position = Vector2(0, 32)
+
+[node name="CanvasLayer" parent="." unique_id=596898433 instance=ExtResource("5_6tuib")]
+layer = 10

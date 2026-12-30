@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://x8ra37i8jm4l" path="res://scenes/surprise_spike.tscn" id="3_awhgs"]
 [ext_resource type="PackedScene" uid="uid://jcw7o522u8gr" path="res://scenes/spike.tscn" id="4_8m6r7"]
 [ext_resource type="PackedScene" uid="uid://bv0qrtbeg7stm" path="res://scenes/canvas_layer.tscn" id="5_8m6r7"]
+[ext_resource type="FontFile" uid="uid://cd6g8oaxbsvc7" path="res://assets/fonts/PixelOperator8.ttf" id="6_palhj"]
 
 [node name="Bottom_Level2" type="Node2D" unique_id=482815884]
 
@@ -77,3 +78,22 @@ rotation = 3.1415927
 scale = Vector2(0.9081768, -1.329199)
 
 [node name="CanvasLayer" parent="." unique_id=1622127396 instance=ExtResource("5_8m6r7")]
+
+[node name="Label" type="Label" parent="." unique_id=1510714761]
+offset_left = -273.0
+offset_top = -6.0000057
+offset_right = -3.0
+offset_bottom = 68.99999
+scale = Vector2(0.37183386, 0.6206847)
+theme_override_fonts/font = ExtResource("6_palhj")
+text = "PRESS D TO JUMP"
+
+[node name="Label2" type="Label" parent="." unique_id=1026069108]
+offset_left = 207.99994
+offset_top = -7.0
+offset_right = 477.99994
+offset_bottom = 68.0
+scale = Vector2(0.37183386, 0.6206847)
+theme_override_fonts/font = ExtResource("6_palhj")
+text = "TIP2:DONT
+FORGET TIP1"

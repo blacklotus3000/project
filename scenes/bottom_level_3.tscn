@@ -29,7 +29,7 @@ scale = Vector2(0.453125, 0.3359375)
 frame_progress = 0.12522942
 
 [node name="Enemy" parent="." unique_id=704774728 instance=ExtResource("6_rknt2")]
-position = Vector2(-121.00001, 45)
+position = Vector2(-99, 44)
 scale = Vector2(1.5, 1.5)
 
 [node name="CanvasLayer" parent="." unique_id=1622127396 instance=ExtResource("3_m5fyv")]

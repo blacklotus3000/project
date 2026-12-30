@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://df4mq47ixrk05"]
+
+[ext_resource type="Script" uid="uid://cxt0mvfdq1s3i" path="res://scripts/color_rect.gd" id="1_ekxnf"]
+[ext_resource type="FontFile" uid="uid://d0p5vll3ribkj" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_l6cm7"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=596898433]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1912703383]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18826962, 0.868061, 1, 1)
+script = ExtResource("1_ekxnf")
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=1216181432]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -30.5
+offset_right = 0.5
+offset_bottom = 30.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_l6cm7")
+text = "MIRROR MADNESS"
+horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 60
+
+[node name="Label2" type="Label" parent="ColorRect" unique_id=1215308622]
+layout_mode = 0
+offset_left = 400.0
+offset_top = 436.0
+offset_right = 736.0
+offset_bottom = 478.0
+text = "PRESS ENTER TO START"
+resize_font_to_fit = true
+minimum_font_size = 30

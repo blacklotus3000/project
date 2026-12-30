@@ -33,7 +33,6 @@ func _on_timer_timeout() -> void:
 	await get_tree().create_timer(0.2).timeout
 	playing_vic = false
 
-
 func change_lvl(top_path: String, bottom_path: String) -> void:
 	Rev1 = false
 	Rev2 = false
@@ -50,7 +49,7 @@ func change_lvl(top_path: String, bottom_path: String) -> void:
 		worlds[i].remove_child(old_level)
 		old_level.queue_free()
 		var newlevel = scenes[i].instantiate()
+		var player_groups = ["Player1", "Player2"]
+		get_tree().get_first_node_in_group(player_groups[i]).global_position = newlevel.position + newlevel.get_node("Spawn").position
 		worlds[i].add_child(newlevel)
 		worlds[i].move_child(newlevel, 0)
-		var player_groups = ["Player1", "Player2"]
-		get_tree().get_first_node_in_group(player_groups[i]).global_position = newlevel.get_node("Spawn").global_position
