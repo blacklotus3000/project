@@ -4,6 +4,7 @@ var current_level = 1
 var top = false
 var bottom = false
 var playing_vic = false
+var Entered = false
 
 var timer: Timer
 

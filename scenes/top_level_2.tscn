@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://cope0anphkkok"]
 
 [ext_resource type="PackedScene" uid="uid://bli4yh1rftos6" path="res://scenes/tile_map_top.tscn" id="1_5glun"]
+[ext_resource type="Script" uid="uid://c3lu86aujaigt" path="res://scripts/top_level_2.gd" id="1_8ps40"]
 [ext_resource type="Texture2D" uid="uid://vmmy8o2ua8uu" path="res://assets/Terrain/Terrain (16x16).png" id="4_8ps40"]
 [ext_resource type="PackedScene" uid="uid://hekr7q0le3sj" path="res://scenes/victory.tscn" id="5_c0ge7"]
 [ext_resource type="Texture2D" uid="uid://biilwimv8pq1p" path="res://assets/Items/Boxes/Box1/Idle.png" id="5_phdlg"]
+[ext_resource type="PackedScene" uid="uid://jcw7o522u8gr" path="res://scenes/spike.tscn" id="6_bygox"]
 [ext_resource type="Texture2D" uid="uid://dboa4mfqxoa1r" path="res://assets/Background/Brown.png" id="6_w5w32"]
+[ext_resource type="PackedScene" uid="uid://dp6dvp54hcytj" path="res://scenes/crystal.tscn" id="7_0i0cb"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_n8phv"]
 tile_data = PackedInt32Array(0, 131074, 6, 65536, 131074, 5, 131072, 131074, 5, 196608, 131074, 5, 262144, 131074, 5, 327680, 131074, 5, 393216, 131074, 5, 458752, 131074, 5, 524288, 131074, 5, 589824, 131074, 4, 1, 65538, 6, 589825, 65538, 4, 2, 65538, 6, 589826, 65538, 4, 3, 65538, 6, 589827, 65538, 4, 4, 65538, 6, 589828, 65538, 4, 5, 65538, 6, 589829, 65538, 4, 6, 65538, 6, 589830, 65538, 4, 7, 65538, 6, 589831, 65538, 4, 8, 65538, 6, 589832, 65538, 4, 9, 65538, 6, 589833, 65538, 4, 10, 65538, 6, 589834, 65538, 4, 11, 65538, 6, 589835, 65538, 4, 12, 65538, 6, 589836, 65538, 4, 13, 65538, 6, 589837, 65538, 4, 14, 65538, 6, 589838, 65538, 4, 15, 65538, 6, 589839, 65538, 4, 16, 65538, 6, 589840, 65538, 4, 17, 65538, 6, 589841, 65538, 4, 18, 65538, 6, 589842, 65538, 4, 19, 65538, 6, 589843, 65538, 4, 20, 65538, 6, 589844, 65538, 4, 21, 65538, 6, 589845, 65538, 4, 22, 65538, 6, 589846, 65538, 4, 23, 65538, 6, 589847, 65538, 4, 24, 2, 6, 65560, 2, 5, 131096, 2, 5, 196632, 2, 5, 262168, 2, 5, 327704, 2, 5, 393240, 2, 5, 458776, 2, 5, 524312, 2, 5, 589848, 2, 4)
@@ -333,14 +336,67 @@ sources/5 = SubResource("TileSetAtlasSource_n70e3")
 sources/7 = SubResource("TileSetAtlasSource_15b6i")
 pattern_0 = SubResource("TileMapPattern_n8phv")
 
-[node name="Top_Level1" type="Node2D" unique_id=1404975913]
+[node name="Top_Level2" type="Node2D" unique_id=1404975913]
+position = Vector2(-144, 25)
+script = ExtResource("1_8ps40")
 
 [node name="TileMap" parent="." unique_id=1267258746 instance=ExtResource("1_5glun")]
+position = Vector2(144, -25)
 tile_set = SubResource("TileSet_2vi5l")
+layer_0/tile_data = PackedInt32Array(-262156, 131074, 6, -196620, 131074, 5, -131084, 131074, 5, -65548, 131074, 5, -12, 131074, 5, 65524, 131074, 5, 131060, 131074, 5, 196596, 131074, 5, 262132, 131074, 5, 327668, 131074, 4, -262155, 65538, 6, 327669, 65538, 4, -262154, 65538, 6, 327670, 65538, 4, -262153, 65538, 6, 327671, 65538, 4, -262152, 65538, 6, 327672, 65538, 4, -262151, 65538, 6, 327673, 65538, 4, -262150, 65538, 6, 327674, 65538, 4, -262149, 65538, 6, 327675, 65538, 4, -262148, 65538, 6, 327676, 65538, 4, -262147, 65538, 6, 327677, 65538, 4, -262146, 65538, 6, 327678, 65538, 4, -262145, 65538, 6, 327679, 65538, 4, -327680, 65538, 6, 262144, 65538, 4, -327679, 65538, 6, 262145, 65538, 4, -327678, 65538, 6, 262146, 65538, 4, -327677, 65538, 6, 262147, 65538, 4, -327676, 65538, 6, 262148, 65538, 4, -327675, 65538, 6, 262149, 65538, 4, -327674, 65538, 6, 262150, 65538, 4, -327673, 65538, 6, 262151, 65538, 4, -327672, 65538, 6, 262152, 65538, 4, -327671, 65538, 6, 262153, 65538, 4, -327670, 65538, 6, 262154, 65538, 4, -327669, 65538, 6, 262155, 65538, 4, -327668, 2, 6, -262132, 2, 5, -196596, 2, 5, -131060, 2, 5, -65524, 2, 5, 12, 2, 5, 65548, 2, 5, 131084, 2, 5, 196620, 2, 5, 262156, 2, 4, 262133, 786434, 1, 65525, 458754, 6, 65526, 458754, 6, 65527, 458754, 6, 65528, 458754, 6, 65529, 458754, 6, 65530, 458754, 6, -11, 458754, 4, -10, 458754, 4, -9, 458754, 4, -8, 458754, 4, -7, 458754, 4, -6, 458754, 4, 196618, 458754, 5, 196619, 786434, 1, 131082, 393218, 4, 131083, 524290, 4, -262134, 851970, 1, -196598, 851970, 2, -262133, 917506, 1, -196597, 917506, 2, -262135, 786434, 1, 196605, 393218, 4, 196606, 524290, 4, 262141, 393218, 6, 262142, 524290, 6, 131071, 393218, 4, 196607, 393218, 5, 262143, 393218, 6, 65536, 458754, 4, 131072, 458754, 5, 196608, 458754, 6, 65537, 458754, 4, 131073, 458754, 5, 196609, 458754, 6, 65538, 458754, 4, 131074, 458754, 5, 196610, 458754, 6, 65539, 458754, 4, 131075, 458754, 5, 196611, 458754, 6, 65540, 458754, 4, 131076, 458754, 5, 196612, 458754, 6, 65541, 458754, 4, 131077, 458754, 5, 196613, 458754, 6, 131078, 458754, 5, 196614, 458754, 6, 131079, 458754, 5, 196615, 458754, 6, 65543, 458754, 4, 65542, 458754, 4, -196609, 851970, 1, -131073, 851970, 2, -262144, 917506, 1, -196608, 917506, 2, -262143, 851970, 1, -196607, 851970, 2, -262142, 917506, 1, -196606, 917506, 2, -262141, 851970, 1, -196605, 851970, 2, -262140, 917506, 1, -196604, 917506, 2, -262139, 851970, 1, -196603, 851970, 2, -262138, 917506, 1, -196602, 917506, 2, 131080, 393218, 4, 131081, 458754, 4)
 
 [node name="Spawn" type="Marker2D" parent="." unique_id=1361946389]
-position = Vector2(1, 32)
+position = Vector2(18, 19)
 
 [node name="Victory" parent="." unique_id=800984336 instance=ExtResource("5_c0ge7")]
-position = Vector2(-162.5, -34)
+position = Vector2(322.99994, -13.000006)
 scale = Vector2(0.625, 0.625)
+
+[node name="Spike" parent="." unique_id=1668870546 instance=ExtResource("6_bygox")]
+position = Vector2(-22.00003, 1.0000038)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike2" parent="." unique_id=488672380 instance=ExtResource("6_bygox")]
+position = Vector2(40.999985, 1.0000038)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike3" parent="." unique_id=2023922223 instance=ExtResource("6_bygox")]
+position = Vector2(19.99997, 1.0000019)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike4" parent="." unique_id=1966832073 instance=ExtResource("6_bygox")]
+position = Vector2(-1.0000153, 1.0000019)
+rotation = -3.1415925
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike6" parent="." unique_id=2101511211 instance=ExtResource("6_bygox")]
+position = Vector2(201.99997, -46.999992)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike7" parent="." unique_id=96855746 instance=ExtResource("6_bygox")]
+position = Vector2(180.99995, -46.999992)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike8" parent="." unique_id=1066902978 instance=ExtResource("6_bygox")]
+position = Vector2(159.99995, -46.999992)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike9" parent="." unique_id=83761565 instance=ExtResource("6_bygox")]
+position = Vector2(244.99998, -47)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Spike10" parent="." unique_id=905498522 instance=ExtResource("6_bygox")]
+position = Vector2(223.99998, -46.999996)
+rotation = 3.1415927
+scale = Vector2(1.422633, 1.3395998)
+
+[node name="Crystal" parent="." unique_id=1738476090 instance=ExtResource("7_0i0cb")]
+position = Vector2(140, -25)
+scale = Vector2(0.4, 0.4)

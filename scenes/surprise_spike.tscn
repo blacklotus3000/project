@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://x8ra37i8jm4l"]
+
+[ext_resource type="Script" uid="uid://dkfo2b68akwle" path="res://scripts/surprise_spike.gd" id="1_hcybg"]
+[ext_resource type="Texture2D" uid="uid://6k1uoilu1w6h" path="res://assets/Traps/Spikes/Idle.png" id="2_bb6bs"]
+[ext_resource type="PackedScene" uid="uid://cqaqqppnr08hb" path="res://scenes/kill_zone.tscn" id="3_e8qcu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ti0fb"]
+size = Vector2(15, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r1rma"]
+size = Vector2(23, 13)
+
+[node name="SurpriseSpike" type="Area2D" unique_id=1668870546]
+script = ExtResource("1_hcybg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1467614204]
+texture = ExtResource("2_bb6bs")
+
+[node name="KillZone" parent="." unique_id=903401303 instance=ExtResource("3_e8qcu")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=778754369]
+position = Vector2(-0.5, 4.5)
+shape = SubResource("RectangleShape2D_ti0fb")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1810909717]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1331251845]
+position = Vector2(-0.5, 4.5)
+shape = SubResource("RectangleShape2D_r1rma")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

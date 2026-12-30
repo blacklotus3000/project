@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://jcw7o522u8gr"]
+
+[ext_resource type="Texture2D" uid="uid://6k1uoilu1w6h" path="res://assets/Traps/Spikes/Idle.png" id="1_7a7y0"]
+[ext_resource type="PackedScene" uid="uid://cqaqqppnr08hb" path="res://scenes/kill_zone.tscn" id="2_d2mqm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ti0fb"]
+size = Vector2(15, 7)
+
+[node name="Spike" type="Area2D" unique_id=1668870546]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1467614204]
+texture = ExtResource("1_7a7y0")
+
+[node name="KillZone" parent="." unique_id=903401303 instance=ExtResource("2_d2mqm")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=778754369]
+position = Vector2(-0.5, 4.5)
+shape = SubResource("RectangleShape2D_ti0fb")

@@ -5,7 +5,7 @@ var colshape:CollisionShape2D = null
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if body.name == "Player":
+	if (body.is_in_group("Player1") or body.is_in_group("Player2")) and timer.is_stopped():
 		print("You died!")
 		colshape = body.get_node("CollisionShape2D")
 		colshape.set_deferred("disabled", true)
