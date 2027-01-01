@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://debu7danuivf3" path="res://scenes/spikes_layer.tscn" id="3_rknt2"]
 [ext_resource type="PackedScene" uid="uid://dp6dvp54hcytj" path="res://scenes/crystal.tscn" id="5_v7mjl"]
 [ext_resource type="PackedScene" uid="uid://dmrdve52dncxk" path="res://scenes/enemy.tscn" id="6_rknt2"]
+[ext_resource type="Script" uid="uid://bm4lm7e18wadh" path="res://scripts/spikes_layer_2.gd" id="7_1lebk"]
 
 [node name="Bottom_Level3" type="Node2D" unique_id=482815884]
 script = ExtResource("1_teyol")
@@ -31,5 +32,8 @@ frame_progress = 0.12522942
 [node name="Enemy" parent="." unique_id=704774728 instance=ExtResource("6_rknt2")]
 position = Vector2(-99, 44)
 scale = Vector2(1.5, 1.5)
+
+[node name="SpikesLayer2" parent="." unique_id=1338349474 instance=ExtResource("3_rknt2")]
+script = ExtResource("7_1lebk")
 
 [node name="CanvasLayer" parent="." unique_id=1622127396 instance=ExtResource("3_m5fyv")]

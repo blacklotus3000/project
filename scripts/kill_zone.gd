@@ -7,7 +7,6 @@ var colshape:CollisionShape2D = null
 
 func _on_body_entered(body: Node2D) -> void:
 	if (body.is_in_group("Player1") or body.is_in_group("Player2")) and timer.is_stopped():
-		print("You died!")
 		audio_stream_player.play()
 		colshape = body.get_node("CollisionShape2D")
 		colshape.set_deferred("disabled", true)
@@ -18,6 +17,7 @@ func _on_body_entered(body: Node2D) -> void:
 	
 	
 func _on_timer_timeout() -> void:
+	GameManager.deaths += 1
 	Engine.time_scale = 1
 	GameManager.top = false
 	GameManager.bottom = false

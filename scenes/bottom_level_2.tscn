@@ -78,22 +78,27 @@ rotation = 3.1415927
 scale = Vector2(0.9081768, -1.329199)
 
 [node name="CanvasLayer" parent="." unique_id=1622127396 instance=ExtResource("5_8m6r7")]
+visible = false
 
 [node name="Label" type="Label" parent="." unique_id=1510714761]
-offset_left = -273.0
-offset_top = -6.0000057
-offset_right = -3.0
-offset_bottom = 68.99999
+offset_left = -265.00003
+offset_top = -29.0
+offset_right = 4.9999695
+offset_bottom = 46.0
 scale = Vector2(0.37183386, 0.6206847)
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1, -1)
 theme_override_fonts/font = ExtResource("6_palhj")
 text = "PRESS D TO JUMP"
 
 [node name="Label2" type="Label" parent="." unique_id=1026069108]
 offset_left = 207.99994
 offset_top = -7.0
-offset_right = 477.99994
-offset_bottom = 68.0
+offset_right = 351.99994
+offset_bottom = 33.2781
 scale = Vector2(0.37183386, 0.6206847)
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1, -1)
 theme_override_fonts/font = ExtResource("6_palhj")
 text = "TIP2:DONT
 FORGET TIP1"

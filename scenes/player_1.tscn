@@ -6,6 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://ce67cpnkspdji" path="res://assets/Main Characters/Virtual Guy/Jump (32x32).png" id="3_f2c3w"]
 [ext_resource type="Texture2D" uid="uid://rj6yogxmre5f" path="res://assets/Main Characters/Virtual Guy/Run (32x32).png" id="4_jkihx"]
 [ext_resource type="AudioStream" uid="uid://dtpi5hgphu4wp" path="res://assets/sounds/jump.wav" id="6_f2c3w"]
+[ext_resource type="Script" uid="uid://dhv7gs1tj0ljd" path="res://scripts/audio_stream_player_reverse.gd" id="7_jkihx"]
+[ext_resource type="AudioStream" uid="uid://dp6avu2vjlg4e" path="res://assets/sounds/power_up.wav" id="7_qgfdq"]
+[ext_resource type="AudioStream" uid="uid://bfl33ye7vedba" path="res://assets/sounds/tap.wav" id="9_7m5b5"]
+[ext_resource type="Script" uid="uid://crwqeopycf8gr" path="res://scripts/audio_stream_player_entered.gd" id="9_cyakk"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qgfdq"]
 atlas = ExtResource("1_vod78")
@@ -224,3 +228,11 @@ shape = SubResource("RectangleShape2D_v81y4")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=66312975]
 stream = ExtResource("6_f2c3w")
+
+[node name="AudioStreamPlayerReverse" type="AudioStreamPlayer" parent="." unique_id=680784560]
+stream = ExtResource("7_qgfdq")
+script = ExtResource("7_jkihx")
+
+[node name="AudioStreamPlayerEntered" type="AudioStreamPlayer" parent="." unique_id=648087295]
+stream = ExtResource("9_7m5b5")
+script = ExtResource("9_cyakk")

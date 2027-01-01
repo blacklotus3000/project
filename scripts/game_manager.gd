@@ -8,7 +8,7 @@ var Entered = false
 var Rev1 = false
 var Rev2 = false
 var Level3_top = true
-
+var deaths = 0
 var timer: Timer
 
 func _ready() -> void:
@@ -21,6 +21,8 @@ func _ready() -> void:
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_focus_next"):
 		Level3_top = !Level3_top
+	if event.is_action_pressed("restart") and current_level <= 3:
+		change_lvl("res://scenes/top_level_" + str(current_level)+ ".tscn", "res://scenes/bottom_level_" + str(current_level)+ ".tscn")
 
 func _on_timer_timeout() -> void:
 	if current_level < 3:
@@ -34,6 +36,8 @@ func _on_timer_timeout() -> void:
 	playing_vic = false
 
 func change_lvl(top_path: String, bottom_path: String) -> void:
+	top = false
+	bottom = false
 	Rev1 = false
 	Rev2 = false
 	Entered = false
@@ -45,11 +49,21 @@ func change_lvl(top_path: String, bottom_path: String) -> void:
 	get_tree().set_group("Player1", "velocity", Vector2.ZERO)
 	get_tree().set_group("Player2", "velocity", Vector2.ZERO)
 	for i in worlds.size():
+		var player_groups = ["Player1", "Player2"]
+		var player = get_tree().get_first_node_in_group(player_groups[i])
+		var collision = player.get_node("CollisionShape2D")
+		collision.disabled = true
 		var old_level = worlds[i].get_child(0)
 		worlds[i].remove_child(old_level)
 		old_level.queue_free()
 		var newlevel = scenes[i].instantiate()
-		var player_groups = ["Player1", "Player2"]
 		get_tree().get_first_node_in_group(player_groups[i]).global_position = newlevel.position + newlevel.get_node("Spawn").position
 		worlds[i].add_child(newlevel)
 		worlds[i].move_child(newlevel, 0)
+	
+	await get_tree().create_timer(0.05).timeout
+	var players = [get_node("/root/VBoxContainer/SubViewportContainer/SubViewport/WorldTop/Player1"), get_node("/root/VBoxContainer/SubViewportContainer2/SubViewport/WorldBottom/Player2")]
+	for i in players.size():
+		players[i].get_node("CollisionShape2D").disabled = false
+	
+	

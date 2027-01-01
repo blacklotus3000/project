@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://jcw7o522u8gr" path="res://scenes/spike.tscn" id="7_pwrkw"]
 [ext_resource type="PackedScene" uid="uid://cqn4hqlu1mqsx" path="res://scenes/mirror.tscn" id="8_orenn"]
 [ext_resource type="PackedScene" uid="uid://dmrdve52dncxk" path="res://scenes/enemy.tscn" id="9_orenn"]
+[ext_resource type="Script" uid="uid://bm4lm7e18wadh" path="res://scripts/spikes_layer_2.gd" id="10_0515i"]
 [ext_resource type="PackedScene" uid="uid://debu7danuivf3" path="res://scenes/spikes_layer.tscn" id="10_o1caf"]
 [ext_resource type="Script" uid="uid://bgri7iqnaf7x2" path="res://scripts/enemy2.gd" id="12_5gaty"]
 [ext_resource type="FontFile" uid="uid://cd6g8oaxbsvc7" path="res://assets/fonts/PixelOperator8.ttf" id="13_658ef"]
@@ -370,6 +371,9 @@ scale = Vector2(0.51562506, 0.4453125)
 flip_h = true
 
 [node name="SpikesLayer" parent="." unique_id=1186347998 instance=ExtResource("10_o1caf")]
+
+[node name="SpikesLayer2" parent="." unique_id=699528885 instance=ExtResource("10_o1caf")]
+script = ExtResource("10_0515i")
 
 [node name="Enemy" parent="." unique_id=704774728 instance=ExtResource("9_orenn")]
 position = Vector2(-111.00001, 45)

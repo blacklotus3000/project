@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cxt0mvfdq1s3i" path="res://scripts/color_rect.gd" id="1_ekxnf"]
 [ext_resource type="FontFile" uid="uid://d0p5vll3ribkj" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_l6cm7"]
+[ext_resource type="FontFile" uid="uid://cd6g8oaxbsvc7" path="res://assets/fonts/PixelOperator8.ttf" id="3_bqqt6"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=596898433]
 
@@ -35,10 +36,11 @@ minimum_font_size = 60
 
 [node name="Label2" type="Label" parent="ColorRect" unique_id=1215308622]
 layout_mode = 0
-offset_left = 400.0
-offset_top = 436.0
-offset_right = 736.0
-offset_bottom = 478.0
+offset_left = 352.0
+offset_top = 441.0
+offset_right = 836.0
+offset_bottom = 483.0
+theme_override_fonts/font = ExtResource("3_bqqt6")
 text = "PRESS ENTER TO START"
 resize_font_to_fit = true
 minimum_font_size = 30

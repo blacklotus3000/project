@@ -362,12 +362,13 @@ scale = Vector2(0.37183386, 0.6206847)
 theme_override_fonts/font = ExtResource("8_n8phv")
 text = "USE A AND 
 D TO MOVE
-SPACE TO JUMP"
+SPACE TO JUMP
+R TO RESTART"
 
 [node name="Label2" type="Label" parent="." unique_id=1881045331]
-offset_left = 215.99994
+offset_left = 217.99995
 offset_top = -11.0
-offset_right = 485.99994
+offset_right = 487.99994
 offset_bottom = 64.0
 scale = Vector2(0.37183386, 0.6206847)
 theme_override_fonts/font = ExtResource("8_n8phv")

@@ -24,6 +24,7 @@ func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
 	if GameManager.Rev1  == true:
 		direction = Input.get_axis("move_right", "move_left")
+		animated_sprite.modulate = Color(0.8, 0.4, 1.0)
 	if direction:
 		velocity.x = direction * SPEED
 	else:
